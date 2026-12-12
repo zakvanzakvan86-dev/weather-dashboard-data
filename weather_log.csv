@@ -4774,3 +4774,8 @@ timestamp,city,temp,humidity,wind_speed,condition
 2026-12-11 22:54:22,Delhi,17.96,82,1.03,Mist
 2026-12-11 22:54:22,Chennai,24.15,86,1.54,Mist
 2026-12-11 22:54:22,Kolkata,18.97,94,0,Mist
+2026-12-12 12:10:03,Bengaluru,25.2,42,3.87,Clouds
+2026-12-12 12:10:03,Mumbai,29.02,63,3.6,Smoke
+2026-12-12 12:10:03,Delhi,21.96,60,3.6,Haze
+2026-12-12 12:10:03,Chennai,27.3,74,3.09,Mist
+2026-12-12 12:10:03,Kolkata,25.97,83,3.09,Mist
