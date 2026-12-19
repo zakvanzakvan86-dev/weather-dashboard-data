@@ -1,8 +1,7 @@
 forecast_time,city,temp,humidity,condition
-2026-12-19 21:00:00,Bengaluru,19.03,88,Clouds
-2026-12-20 00:00:00,Bengaluru,18.47,89,Clouds
-2026-12-20 03:00:00,Bengaluru,20.21,79,Clouds
-2026-12-20 06:00:00,Bengaluru,23.74,45,Clouds
+2026-12-20 00:00:00,Bengaluru,17.86,93,Clouds
+2026-12-20 03:00:00,Bengaluru,18.69,88,Clouds
+2026-12-20 06:00:00,Bengaluru,21.78,61,Clouds
 2026-12-20 09:00:00,Bengaluru,24.28,38,Clouds
 2026-12-20 12:00:00,Bengaluru,23.64,56,Clouds
 2026-12-20 15:00:00,Bengaluru,21.78,69,Clouds
@@ -39,10 +38,10 @@ forecast_time,city,temp,humidity,condition
 2026-12-24 12:00:00,Bengaluru,25.33,43,Clear
 2026-12-24 15:00:00,Bengaluru,20.73,59,Clear
 2026-12-24 18:00:00,Bengaluru,19.25,69,Clear
-2026-12-19 21:00:00,Mumbai,26.99,50,Clouds
-2026-12-20 00:00:00,Mumbai,26.28,49,Clouds
-2026-12-20 03:00:00,Mumbai,25.6,48,Clouds
-2026-12-20 06:00:00,Mumbai,27.09,48,Clouds
+2026-12-24 21:00:00,Bengaluru,17.53,83,Clear
+2026-12-20 00:00:00,Mumbai,24.99,53,Clouds
+2026-12-20 03:00:00,Mumbai,24.96,51,Clouds
+2026-12-20 06:00:00,Mumbai,26.39,49,Clouds
 2026-12-20 09:00:00,Mumbai,28.34,45,Clouds
 2026-12-20 12:00:00,Mumbai,26.58,61,Clouds
 2026-12-20 15:00:00,Mumbai,26.36,65,Clouds
@@ -79,10 +78,10 @@ forecast_time,city,temp,humidity,condition
 2026-12-24 12:00:00,Mumbai,24.85,74,Clouds
 2026-12-24 15:00:00,Mumbai,24.66,75,Clouds
 2026-12-24 18:00:00,Mumbai,24.41,75,Clouds
-2026-12-19 21:00:00,Delhi,13.05,76,Clouds
-2026-12-20 00:00:00,Delhi,11.92,60,Clouds
-2026-12-20 03:00:00,Delhi,11.41,38,Clouds
-2026-12-20 06:00:00,Delhi,19.56,16,Clouds
+2026-12-24 21:00:00,Mumbai,24.1,76,Clouds
+2026-12-20 00:00:00,Delhi,12.05,76,Clouds
+2026-12-20 03:00:00,Delhi,11.61,57,Clouds
+2026-12-20 06:00:00,Delhi,17.06,36,Clouds
 2026-12-20 09:00:00,Delhi,23.52,14,Clouds
 2026-12-20 12:00:00,Delhi,19.27,16,Clouds
 2026-12-20 15:00:00,Delhi,16.35,19,Clouds
@@ -119,10 +118,10 @@ forecast_time,city,temp,humidity,condition
 2026-12-24 12:00:00,Delhi,24.85,28,Clear
 2026-12-24 15:00:00,Delhi,22.78,34,Clear
 2026-12-24 18:00:00,Delhi,21.56,37,Clear
-2026-12-19 21:00:00,Chennai,25.29,86,Rain
-2026-12-20 00:00:00,Chennai,24.64,85,Clouds
-2026-12-20 03:00:00,Chennai,25.93,81,Clouds
-2026-12-20 06:00:00,Chennai,29.54,65,Rain
+2026-12-24 21:00:00,Delhi,20.71,40,Clear
+2026-12-20 00:00:00,Chennai,24.67,90,Clouds
+2026-12-20 03:00:00,Chennai,25.09,87,Clouds
+2026-12-20 06:00:00,Chennai,27.92,73,Rain
 2026-12-20 09:00:00,Chennai,29.58,65,Clouds
 2026-12-20 12:00:00,Chennai,27.43,71,Clouds
 2026-12-20 15:00:00,Chennai,27.15,74,Clouds
@@ -159,10 +158,10 @@ forecast_time,city,temp,humidity,condition
 2026-12-24 12:00:00,Chennai,25.81,68,Clouds
 2026-12-24 15:00:00,Chennai,25.51,69,Clouds
 2026-12-24 18:00:00,Chennai,25.16,70,Clouds
-2026-12-19 21:00:00,Kolkata,14.97,77,Clouds
-2026-12-20 00:00:00,Kolkata,14.76,68,Clouds
-2026-12-20 03:00:00,Kolkata,16.86,48,Clouds
-2026-12-20 06:00:00,Kolkata,22.06,24,Clouds
+2026-12-24 21:00:00,Chennai,24.77,71,Clouds
+2026-12-20 00:00:00,Kolkata,14.97,77,Clouds
+2026-12-20 03:00:00,Kolkata,15.77,64,Clouds
+2026-12-20 06:00:00,Kolkata,19.7,41,Clouds
 2026-12-20 09:00:00,Kolkata,22.72,24,Clouds
 2026-12-20 12:00:00,Kolkata,19.8,33,Clouds
 2026-12-20 15:00:00,Kolkata,18.94,34,Clouds
@@ -199,3 +198,4 @@ forecast_time,city,temp,humidity,condition
 2026-12-24 12:00:00,Kolkata,23.77,36,Clouds
 2026-12-24 15:00:00,Kolkata,21.85,40,Clouds
 2026-12-24 18:00:00,Kolkata,20.86,40,Clouds
+2026-12-24 21:00:00,Kolkata,19.5,44,Clouds
