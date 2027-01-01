@@ -5124,3 +5124,8 @@ timestamp,city,temp,humidity,wind_speed,condition
 2027-01-01 15:35:46,Delhi,10.96,87,2.57,Mist
 2027-01-01 15:35:46,Chennai,26.8,76,3.09,Mist
 2027-01-01 15:35:46,Kolkata,18.97,63,0,Haze
+2027-01-01 21:57:40,Bengaluru,17.22,76,3.57,Clear
+2027-01-01 21:57:40,Mumbai,26.99,57,2.06,Smoke
+2027-01-01 21:57:40,Delhi,8.35,92,2.06,Mist
+2027-01-01 21:57:40,Chennai,25.58,78,2.06,Mist
+2027-01-01 21:57:41,Kolkata,15.97,82,2.57,Mist
